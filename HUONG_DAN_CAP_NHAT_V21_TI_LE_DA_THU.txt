@@ -1,0 +1,16 @@
+V21 - Thêm tỉ lệ % ở ô Đã Thu trên Tổng quan
+
+Bản này sửa giao diện Tổng quan:
+- Ô Đã Thu sẽ hiển thị thêm: Còn tồn + Tỉ lệ % thu.
+- Tỉ lệ % = Đã Thu có tiền / Tổng Gia hạn x 100.
+- Không cần chạy SQL Supabase mới.
+
+Cách cập nhật:
+1. Copy file .env.local đang chạy tốt sang thư mục bản V21, đặt cùng cấp package.json.
+2. Chạy:
+   npm.cmd install
+   npm.cmd run dev
+
+Trước khi đưa lên internet:
+- Kiểm tra trang Tổng quan.
+- Ô Đã Thu phải hiện dạng: Còn tồn: ... · Tỉ lệ: ...%

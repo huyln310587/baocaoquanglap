@@ -1,0 +1,20 @@
+HUONG DAN CAP NHAT V15 - PTM O DIA BAN KHAC
+
+Ban V15 them lua chon Dia ban khac trong muc Nhap PTM.
+
+Dung khi nhan vien co phat trien Fiber/MyTV/Mesh/Camera ngoai 4 khu vuc:
+- Ka Don
+- Ka Do
+- Proh
+- Quang Lap
+
+Cach cap nhat Supabase:
+1. Mo file supabase/update_v15_ptm_dia_ban_khac.sql
+2. Copy toan bo noi dung
+3. Vao Supabase -> SQL Editor -> New query
+4. Dan vao -> bam Run
+
+Luu y:
+- PTM Dia ban khac van tinh thanh tich cho nhan vien.
+- PTM Dia ban khac khong tinh vao ty le hoan thanh chi tieu 4 khu vuc chinh cua Dia ban Quang Lap.
+- Bao cao theo dia ban phat sinh se co them dong Dia ban khac.

@@ -1,0 +1,50 @@
+BÁO CÁO SỐ LIỆU VNPT ĐỊA BÀN QUẢNG LẬP - BẢN V2
+
+CHẠY WEB:
+1. Giải nén file zip
+2. Mở thư mục bằng VS Code
+3. Mở Terminal
+4. Chạy:
+   npm install
+   npm run dev
+
+Nếu PowerShell báo lỗi npm.ps1 thì chạy:
+   npm.cmd install
+   npm.cmd run dev
+
+Mở web:
+http://localhost:3000
+
+SUPABASE:
+1. Tạo project Supabase
+2. Vào SQL Editor
+3. Chạy file supabase/schema.sql
+4. Đổi .env.local.example thành .env.local
+5. Điền NEXT_PUBLIC_SUPABASE_URL và NEXT_PUBLIC_SUPABASE_ANON_KEY
+6. Chạy lại npm run dev
+
+ĐỔI TÀI KHOẢN ĐẦU TIÊN THÀNH ADMIN:
+update profiles
+set role = 'admin', full_name = 'Quản lý Quảng Lập'
+where email = 'email-cua-anh@example.com';
+
+
+## Quy đổi phát triển mới
+
+Bản V3 đã thêm mục quy đổi trong phần Chỉ tiêu và Báo cáo:
+
+- 1 Fiber = 2 MyTV = 3 Mesh/Camera.
+- Công thức quy về Fiber tương đương: Fiber + MyTV/2 + Mesh/3 + Camera/3.
+- Gia hạn và thanh toán vẫn giữ chỉ tiêu riêng, không tính vào quy đổi phát triển mới.
+
+
+V13: Mục Nhân viên có thêm nhóm "Khác" ngoài 4 khu vực chính. Khi nhập PTM vẫn chọn địa bàn phát sinh thuộc 4 khu vực chính.
+
+
+## V15 - PTM ở địa bàn khác
+
+- Trang Nhập PTM có thêm lựa chọn `Địa bàn khác` trong mục Địa bàn phát sinh PTM.
+- Dùng cho Fiber/MyTV/Mesh/Camera phát triển ngoài 4 khu vực Ka Đơn, Ka Đô, Proh, Quảng Lập.
+- Số liệu vẫn cộng cho nhân viên phát triển, nhưng không tính vào tỷ lệ hoàn thành chỉ tiêu 4 khu vực chính.
+- Báo cáo theo địa bàn phát sinh sẽ có thêm dòng `Địa bàn khác` để theo dõi riêng.
+- Cần chạy file `supabase/update_v15_ptm_dia_ban_khac.sql` nếu đang dùng Supabase.

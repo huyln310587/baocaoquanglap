@@ -1,0 +1,15 @@
+Bản V5 đã bỏ dữ liệu mẫu khỏi phần tổng quan.
+
+Nếu tổng quan vẫn còn số liệu cũ, làm 1 trong 2 cách:
+
+Cách 1 - Xóa dữ liệu mẫu trong trình duyệt:
+Mở web -> bấm F12 -> tab Console -> dán:
+localStorage.removeItem("vnpt_reports");
+location.reload();
+
+Cách 2 - Xóa dữ liệu mẫu trong Supabase:
+Vào Supabase -> SQL Editor -> chạy file:
+supabase/delete_demo_reports.sql
+
+Sau đó tắt web bằng Ctrl + C và chạy lại:
+npm.cmd run dev

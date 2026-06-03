@@ -1,0 +1,16 @@
+BẢN V13 - THÊM NHÓM NHÂN VIÊN KHÁC
+
+Nội dung cập nhật:
+1. Trong mục Nhân viên, phần Khu vực/Nhóm có thêm lựa chọn: Khác.
+2. Nhóm Khác dùng cho nhân viên không thuộc 4 khu vực Ka Đơn, Ka Đô, Proh, Quảng Lập.
+3. Khi nhập PTM, vẫn chọn Địa bàn phát sinh PTM là 1 trong 4 khu vực chính.
+4. Báo cáo nhân viên vẫn tính cho đúng người phát triển.
+5. Gia hạn vẫn nhập theo 4 Khu vực Quản lý, không có Khác.
+
+Cần chạy SQL cập nhật trong Supabase:
+- Mở file supabase/update_v13_nhanvien_khac.sql
+- Copy toàn bộ
+- Vào Supabase > SQL Editor > New query
+- Dán vào và bấm Run
+
+Sau đó chạy lại web.

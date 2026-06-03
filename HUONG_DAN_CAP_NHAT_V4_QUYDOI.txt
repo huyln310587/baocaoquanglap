@@ -1,0 +1,15 @@
+HUONG DAN CAP NHAT V4 - QUY DOI TINH NGUOC
+
+1. Giai nen ban V4.
+2. Copy file .env.local dang chay duoc tu ban cu sang thu muc moi.
+3. Mo Supabase > SQL Editor > New query.
+4. Mo file supabase/update_v4_quydoi.sql, copy toan bo noi dung va bam Run.
+5. Chay web:
+   npm.cmd install
+   npm.cmd run dev
+
+Cach tinh moi:
+- Nhap Tong quy doi PTM.
+- 1 Fiber = 2 MyTV = 3 Mesh = 3 Camera.
+- Vi du Tong quy doi 10 = 10 Fiber = 20 MyTV = 30 Mesh = 30 Camera.
+- Bao cao thuc hien tinh theo cong thuc: Fiber + MyTV/2 + Mesh/3 + Camera/3.

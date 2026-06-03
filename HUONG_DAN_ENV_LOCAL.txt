@@ -1,0 +1,19 @@
+HUONG DAN CAU HINH FILE .env.local
+
+File .env.local da duoc tao san trong thu muc goc du an.
+Anh chi can mo file .env.local va thay 2 dong ben duoi bang thong tin lay tu Supabase:
+
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
+
+Lay thong tin o Supabase:
+Project Settings -> API / API Keys
+
+Can lay:
+1. Project URL
+2. anon public key / publishable key
+
+Luu y:
+- Khong dua service_role key vao file .env.local
+- Sau khi sua .env.local, can tat web va chay lai:
+  npm.cmd run dev

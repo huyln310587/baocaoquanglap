@@ -1,0 +1,38 @@
+V24 - Admin tạo tài khoản cho nhân viên
+
+Thay đổi chính:
+1. Trang đăng nhập đã bỏ nút Tạo tài khoản công khai.
+2. Chỉ Admin mới tạo tài khoản đăng nhập cho nhân viên tại mục Quản trị.
+3. Tài khoản quyền Nhân viên dùng để xem báo cáo, không hiện các mục nhập/sửa dữ liệu.
+4. Muốn tạo tài khoản cần thêm biến SUPABASE_SERVICE_ROLE_KEY.
+
+Cấu hình local:
+1. Mở file .env.local.
+2. Giữ 2 biến cũ:
+   NEXT_PUBLIC_SUPABASE_URL=...
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=...
+3. Thêm biến mới:
+   SUPABASE_SERVICE_ROLE_KEY=...
+
+Lấy SUPABASE_SERVICE_ROLE_KEY:
+Supabase → Project Settings → API Keys → Legacy API keys hoặc Service role key.
+Dán key service_role vào SUPABASE_SERVICE_ROLE_KEY.
+Không được dán key này vào biến NEXT_PUBLIC.
+Không đưa file .env.local lên GitHub.
+
+Cấu hình Vercel:
+Project → Settings → Environment Variables → thêm:
+NEXT_PUBLIC_SUPABASE_URL
+NEXT_PUBLIC_SUPABASE_ANON_KEY
+SUPABASE_SERVICE_ROLE_KEY
+
+Cách dùng:
+1. Đăng nhập bằng tài khoản Admin.
+2. Vào menu Quản trị.
+3. Nhập Họ tên, Email, Mật khẩu ban đầu.
+4. Chọn quyền:
+   - Nhân viên: xem báo cáo cơ bản.
+   - Quản lý: được nhập/sửa số liệu, nhân viên, chỉ tiêu.
+   - Quản trị: toàn quyền.
+5. Bấm Tạo tài khoản cho nhân viên.
+6. Gửi email và mật khẩu ban đầu cho nhân viên đăng nhập.

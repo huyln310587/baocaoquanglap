@@ -1,0 +1,25 @@
+V18 - Sửa % nhân viên nhóm Quảng Lập/Proh
+
+Vấn đề:
+- Nhân viên Hồ Thanh Xuân đã đổi khu vực thành Quảng Lập/Proh.
+- Báo cáo có QD = 1 nhưng % vẫn = 0%.
+- Nguyên nhân thường gặp: chỉ tiêu tháng chưa nằm đúng vào dòng nhân viên Quảng Lập/Proh, hoặc chỉ tiêu cũ nằm ở dòng nhân viên trùng tên trước đó.
+
+Bản V18 đã sửa:
+1. Web tự lấy chỉ tiêu của nhân viên trùng tên nếu dòng Quảng Lập/Proh chưa có chỉ tiêu.
+2. Có file SQL để gộp/chuyển chỉ tiêu cũ sang dòng nhân viên Quảng Lập/Proh.
+
+Cách cập nhật:
+1. Copy .env.local đang chạy tốt sang thư mục V18, đặt cùng cấp với package.json.
+2. Nếu muốn gộp chỉ tiêu cũ trong Supabase:
+   - Mở file supabase/update_v18_tinh_phan_tram_quanglap_proh.sql
+   - Copy toàn bộ
+   - Vào Supabase -> SQL Editor -> New query
+   - Dán vào -> Run
+3. Chạy web:
+   npm.cmd install
+   npm.cmd run dev
+
+Sau đó vào:
+- Chỉ tiêu: kiểm tra dòng Hồ Thanh Xuân / Quảng Lập/Proh có Tổng quy đổi > 0.
+- Tổng quan/Báo cáo: nhân viên có QD sẽ được tính % theo chỉ tiêu.

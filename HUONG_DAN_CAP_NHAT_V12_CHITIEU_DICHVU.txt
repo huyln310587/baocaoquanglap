@@ -1,0 +1,30 @@
+HƯỚNG DẪN CẬP NHẬT V12 - CHỈ TIÊU DỊCH VỤ ĐỊA BÀN QUẢNG LẬP
+
+Bản V12 thêm mục Chỉ tiêu Địa bàn Quảng Lập trong trang Chỉ tiêu.
+
+Mục mới gồm 4 ô nhập:
+- Fiber
+- MyTV
+- Mesh
+- Camera
+
+Tổng dịch vụ được giao = Fiber + MyTV + Mesh + Camera.
+Trang Tổng quan dùng tổng này để tính:
+Đã hoàn thành % = Tổng PTM thực hiện / Tổng dịch vụ được giao x 100.
+
+CÁCH CẬP NHẬT SUPABASE
+1. Mở file: supabase/update_v12_chitieu_dichvu_quanglap.sql
+2. Copy toàn bộ nội dung.
+3. Vào Supabase > SQL Editor > New query.
+4. Dán vào và bấm Run.
+
+CÁCH CHẠY WEB
+1. Copy file .env.local đang chạy tốt sang thư mục V12, đặt cùng cấp với package.json.
+2. Mở Terminal đúng thư mục chứa package.json.
+3. Chạy:
+   npm.cmd install
+   npm.cmd run dev
+
+Nếu báo lỗi không thấy package.json, chạy:
+   dir /s /b package.json
+Sau đó cd vào đúng thư mục có package.json rồi chạy lại.

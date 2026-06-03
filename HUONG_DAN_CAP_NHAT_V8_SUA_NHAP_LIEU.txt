@@ -1,0 +1,32 @@
+HƯỚNG DẪN CẬP NHẬT V8 - SỬA SỐ LIỆU ĐÃ NHẬP
+
+1. Copy file .env.local từ bản đang chạy tốt sang thư mục bản V8.
+   File .env.local phải nằm cùng cấp với package.json.
+
+2. Nếu anh đang dùng Supabase đã có dữ liệu, chạy thêm file:
+   supabase/update_v8_sua_nhap_lieu.sql
+
+   Cách chạy:
+   - Mở file update_v8_sua_nhap_lieu.sql
+   - Copy toàn bộ nội dung
+   - Vào Supabase > SQL Editor > New query
+   - Dán vào > Run
+
+3. Chạy web:
+   cd D:\BaoCao-Quanglap\vnpt-report-quanglap-v8-sua-nhap-lieu
+   npm.cmd install
+   npm.cmd run dev
+
+4. Cách dùng chức năng sửa số liệu:
+   - Vào Nhập số liệu
+   - Chọn đúng Ngày báo cáo
+   - Chọn đúng Nhân viên
+   - Nếu nhân viên đó đã có số liệu trong ngày, các ô Fiber/MyTV/Mesh/Camera/Gia hạn/Thanh toán sẽ tự hiện số cũ.
+   - Anh sửa số mới rồi bấm Cập nhật số liệu.
+   - Hệ thống sẽ thay thế số cũ, không cộng chồng thêm dòng mới.
+
+Ví dụ:
+- Giang đang có Fiber = 1
+- Khi chọn đúng ngày + Giang, ô Fiber sẽ hiện 1
+- Anh sửa thành 2 rồi bấm Cập nhật số liệu
+- Báo cáo sẽ là 2, không phải 1 + 2 = 3.

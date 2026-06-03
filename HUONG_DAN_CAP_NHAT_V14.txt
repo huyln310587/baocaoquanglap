@@ -1,0 +1,25 @@
+BẢN V14 - KIỂM TRA / SỬA / XÓA SỐ LIỆU NHẬP PTM
+
+1. Copy file .env.local đang chạy tốt từ bản cũ sang thư mục bản V14.
+   File .env.local phải nằm cùng cấp với package.json.
+
+2. Nếu anh đã chạy database từ bản V13 thì thường KHÔNG cần chạy SQL mới.
+   Nếu nút Xóa báo lỗi quyền, vào Supabase > SQL Editor và chạy file:
+   supabase/update_v14_kiemtra_sua_xoa_nhaplieu.sql
+
+3. Chạy web:
+   npm.cmd install
+   npm.cmd run dev
+
+4. Điểm mới ở trang Nhập PTM:
+   - Chọn ngày + nhân viên thì số liệu đã nhập sẽ hiện ngay trên form.
+   - Có nút Hôm nay / Hôm qua để kiểm tra nhanh.
+   - Bên dưới có bảng Số liệu đã nhập trong tháng.
+   - Bấm Sửa để đưa dòng cũ lên form.
+   - Bấm Xóa để xóa dòng nhập nhầm.
+   - Bấm Tải lại dữ liệu nếu vừa kiểm tra Supabase hoặc vừa đổi dữ liệu.
+
+5. Ví dụ:
+   Giang đã nhập Fiber = 1 ngày 2026-06-02.
+   Anh vào Nhập PTM > bấm Hôm qua hoặc chọn ngày 2026-06-02 > chọn Vũ Trường Giang.
+   Ô Fiber sẽ hiện sẵn số 1 để sửa thành số mới.

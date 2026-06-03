@@ -1,0 +1,18 @@
+CAP NHAT V16 - TONG QUAN CHI TINH 4 KHU VUC QUANG LAP
+
+Ban nay sua phan Tong quan:
+
+1. 4 o Fiber moi / MyTV moi / Mesh Wifi / Camera chi ghi nhan so lieu PTM thuoc 4 khu vuc chinh:
+   - Ka Don
+   - Ka Do
+   - Proh
+   - Quang Lap
+
+2. PTM o Dia ban khac khong cong vao 4 o tong phat trien moi.
+
+3. PTM o Dia ban khac van duoc theo doi rieng o o:
+   - PTM dia ban khac
+
+4. Phan Dich vu duoc giao va Da hoan thanh van chi tinh theo 4 khu vuc chinh.
+
+Ban nay khong can chay SQL moi. Chi can copy file .env.local dang dung tot sang ban V16 va chay lai web.

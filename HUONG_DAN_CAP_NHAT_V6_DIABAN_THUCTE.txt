@@ -1,0 +1,20 @@
+CẬP NHẬT V6 - ĐỊA BÀN PHÁT SINH THỰC TẾ
+
+Lý do cập nhật:
+- Không tính tỷ lệ % theo địa bàn nữa vì không đúng thực tế.
+- Nhân viên thuộc Ka Đô có thể phát triển ở Ka Đơn, nên báo cáo địa bàn phải lấy theo nơi phát sinh thực tế.
+
+Cách cập nhật Supabase:
+1. Mở file: supabase/update_v6_diaban_thucte.sql
+2. Copy toàn bộ nội dung.
+3. Vào Supabase > SQL Editor > New query.
+4. Dán vào và bấm Run.
+
+Cách nhập số liệu sau V6:
+- Chọn Nhân viên.
+- Chọn Địa bàn phát sinh thực tế: Ka Đơn / Ka Đô / Proh / Quảng Lập.
+- Ví dụ: nhân viên Ka Đô phát triển ở Ka Đơn thì chọn Địa bàn phát sinh thực tế = Ka Đơn.
+
+Báo cáo sau V6:
+- Báo cáo nhân viên: vẫn tính % theo chỉ tiêu cá nhân.
+- Báo cáo địa bàn: chỉ hiển thị số phát sinh thực tế, không hiển thị % địa bàn.

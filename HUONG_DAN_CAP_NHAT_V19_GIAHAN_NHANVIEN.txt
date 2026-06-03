@@ -1,0 +1,28 @@
+HƯỚNG DẪN CẬP NHẬT V19 - GIA HẠN THEO NHÂN VIÊN
+
+Bản V19 thêm phần nhập phiếu thu Gia hạn theo từng nhân viên trong từng Khu vực Quản lý.
+
+1. Giải nén file vnpt-report-quanglap-v19-giahan-nhanvien.zip.
+2. Copy file .env.local đang chạy tốt từ bản cũ sang thư mục bản V19, đặt cùng cấp với package.json.
+3. Vào Supabase -> SQL Editor -> New query.
+4. Mở file: supabase/update_v19_giahan_nhanvien.sql.
+5. Copy toàn bộ nội dung, dán vào SQL Editor rồi bấm Run.
+6. Chạy web:
+
+   cd D:\BaoCao-Quanglap\vnpt-report-quanglap-v19-giahan-nhanvien
+   npm.cmd install
+   npm.cmd run dev
+
+Nếu báo lỗi không thấy package.json, chạy:
+
+   dir /s /b package.json
+
+Thấy package.json ở đâu thì cd vào đúng thư mục đó rồi chạy lại npm.cmd run dev.
+
+CÁCH DÙNG PHẦN GIA HẠN MỚI
+
+- Tổng Gia hạn: nhập theo Khu vực Quản lý.
+- Phiếu đã thu: nhập theo từng Nhân viên Gia hạn.
+- Có thể chọn Nhân viên ngoài địa bàn và nhập tên thủ công.
+- Bảng xếp hạng sẽ cộng phiếu thu theo từng nhân viên trong từng khu vực.
+- Còn tồn = Tổng Gia hạn - tổng phiếu đã thu theo nhân viên.

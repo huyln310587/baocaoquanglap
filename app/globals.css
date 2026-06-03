@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  min-height: 100%;
+  background: #f4f8fb;
+}
+
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+input, select, textarea {
+  font-size: 16px;
+}
+
+
+.vnpt-heart-bg {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(14, 165, 233, 0.18), transparent 34%),
+    radial-gradient(circle at 92% 12%, rgba(125, 211, 252, 0.24), transparent 32%),
+    linear-gradient(135deg, #e9fbff 0%, #f8fdff 42%, #dff6ff 100%);
+}
+
+.vnpt-heart-bg::before,
+.vnpt-heart-bg::after {
+  content: "";
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  filter: brightness(1.08) contrast(1.12) saturate(1.18) drop-shadow(0 22px 44px rgba(14, 116, 144, 0.16));
+}
+
+.vnpt-heart-bg::before {
+  left: clamp(12px, 2vw, 32px);
+  top: 14vh;
+  width: min(34vw, 480px);
+  height: min(46vw, 620px);
+  opacity: 0.62;
+  background-image: url('/brand/vnpt-heart.png');
+}
+
+.vnpt-heart-bg::after {
+  right: clamp(12px, 2.5vw, 40px);
+  top: 14vh;
+  width: min(34vw, 520px);
+  height: min(46vw, 620px);
+  opacity: 0.66;
+  background-image: url('/brand/vnpt-heart-values.png');
+}
+
+.vnpt-page-content {
+  position: relative;
+  z-index: 1;
+}
+
+.vnpt-glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+}
+
+@media (max-width: 900px) {
+  .vnpt-heart-bg::before {
+    left: -72px;
+    top: 70px;
+    width: 360px;
+    height: 360px;
+    opacity: 0.30;
+  }
+
+  .vnpt-heart-bg::after {
+    right: -92px;
+    top: 260px;
+    width: 380px;
+    height: 380px;
+    opacity: 0.28;
+  }
+}

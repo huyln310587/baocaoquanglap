@@ -1,0 +1,15 @@
+Cập nhật V17 - Nhóm nhân viên Quảng Lập/Proh
+
+Bản này thêm lựa chọn Khu vực/Nhóm: Quảng Lập/Proh trong mục Nhân viên.
+Dùng cho nhân viên/quản lý phụ trách chung 2 khu vực Quảng Lập và Proh.
+
+Cách cập nhật Supabase:
+1. Mở file supabase/update_v17_quanglap_proh.sql
+2. Copy toàn bộ nội dung
+3. Vào Supabase > SQL Editor > New query
+4. Dán vào và bấm Run
+
+Lưu ý khi nhập PTM:
+- Nhân viên có thể thuộc nhóm Quảng Lập/Proh.
+- Nhưng khi nhập PTM vẫn phải chọn Địa bàn phát sinh PTM cụ thể: Quảng Lập hoặc Proh.
+- Như vậy thành tích cá nhân vẫn đúng, còn số liệu địa bàn vẫn đúng nơi phát sinh.

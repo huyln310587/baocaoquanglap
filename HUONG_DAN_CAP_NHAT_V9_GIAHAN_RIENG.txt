@@ -1,0 +1,28 @@
+BẢN V9 - TÁCH RIÊNG PHẦN GIA HẠN
+
+Bản này KHÔNG cần chạy thêm SQL Supabase vì vẫn dùng 2 cột cũ:
+- renewal = Tổng Gia hạn
+- payment = Đã Thu
+
+Các thay đổi chính:
+1. Bỏ Gia hạn khỏi bảng Chi tiết phát triển mới theo nhân viên.
+2. Tạo menu riêng: Gia hạn.
+3. Phần Gia hạn hiển thị theo từng Ô:
+   - Tổng Gia hạn
+   - Đã Thu
+   - Còn tồn
+   - Tỉ lệ %
+4. Còn tồn = Tổng Gia hạn - Đã Thu.
+5. Tỉ lệ % = Đã Thu / Tổng Gia hạn x 100.
+6. Dữ liệu Gia hạn được gom theo địa bàn nhân viên đang thuộc về, không lấy theo địa bàn phát sinh.
+
+Cách cập nhật:
+1. Giải nén bản V9.
+2. Copy file .env.local đang chạy tốt từ bản cũ sang thư mục V9, đặt cùng cấp với package.json.
+3. Chạy:
+   npm.cmd install
+   npm.cmd run dev
+
+Nếu báo lỗi package.json:
+- Gõ: dir /s /b package.json
+- cd vào đúng thư mục chứa package.json rồi chạy lại npm.cmd run dev.

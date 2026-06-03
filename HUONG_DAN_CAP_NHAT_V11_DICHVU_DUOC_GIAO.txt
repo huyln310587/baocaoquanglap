@@ -1,0 +1,24 @@
+BẢN V11 - THAY THẺ 2 Ô PTM QUY ĐỔI / % QUY ĐỔI
+
+Đã chỉnh tại trang Tổng quan:
+
+1. Bỏ ô: PTM quy đổi.
+2. Bỏ ô: % quy đổi.
+3. Thay bằng ô: Dịch vụ được giao.
+   - Giá trị = tổng chỉ tiêu dịch vụ được giao của toàn Địa bàn Quảng Lập.
+   - Tính bằng tổng 4 khu vực: Ka Đơn, Ka Đô, Proh, Quảng Lập.
+4. Thay bằng ô: Đã hoàn thành.
+   - Giá trị = phần trăm đã hoàn thành so với tổng dịch vụ được giao.
+   - Ghi chú bên dưới hiển thị: Đã làm / Tổng được giao.
+
+Bản này không cần chạy thêm SQL Supabase.
+Chỉ cần copy file .env.local đang chạy tốt sang bản V11, đặt cùng cấp với package.json, rồi chạy:
+
+npm.cmd install
+npm.cmd run dev
+
+Nếu báo lỗi package.json, chạy:
+
+dir /s /b package.json
+
+Sau đó cd vào đúng thư mục chứa package.json rồi chạy lại.

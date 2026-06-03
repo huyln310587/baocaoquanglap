@@ -1,0 +1,25 @@
+HƯỚNG DẪN CẬP NHẬT V20 - TÁCH ĐÃ THU CÓ TIỀN VÀ PHIẾU GIA HẠN NHÂN VIÊN
+
+Bản V20 sửa phần Gia Hạn:
+
+1. Tổng Gia hạn của Khu vực Quản lý nhập riêng.
+2. Đã Thu có tiền của Khu vực Quản lý nhập riêng.
+3. Còn tồn = Tổng Gia hạn - Đã Thu có tiền.
+4. Tỉ lệ thu = Đã Thu có tiền / Tổng Gia hạn.
+5. Phiếu Gia hạn theo nhân viên chỉ dùng để xếp hạng cá nhân.
+6. Phiếu Gia hạn theo nhân viên KHÔNG cộng vào Đã Thu có tiền và KHÔNG trừ Còn tồn.
+
+CÁCH CẬP NHẬT:
+
+1. Giải nén file V20.
+2. Copy file .env.local đang chạy tốt từ bản cũ sang thư mục V20.
+3. Đặt .env.local cùng cấp với package.json.
+4. Chạy:
+
+npm.cmd install
+npm.cmd run dev
+
+Bản này thường không cần chạy SQL mới nếu anh đã chạy bản V10 trở lên.
+Nếu Supabase báo thiếu cột collected ở bảng area_renewals, chạy file:
+
+supabase/update_v20_giahan_tach_rieng.sql

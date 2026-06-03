@@ -1,0 +1,16 @@
+CẬP NHẬT V10 - TÁCH GIA HẠN THEO KHU VỰC QUẢN LÝ
+
+1. Copy file .env.local đang chạy tốt từ bản cũ sang thư mục bản V10.
+2. Vào Supabase -> SQL Editor -> New query.
+3. Mở file: supabase/update_v10_giahan_khuvuc.sql
+4. Copy toàn bộ nội dung, dán vào SQL Editor và bấm Run.
+5. Chạy web:
+   npm.cmd install
+   npm.cmd run dev
+
+THAY ĐỔI CHÍNH:
+- Trang Nhập PTM chỉ còn Fiber, MyTV, Mesh, Camera.
+- Gia Hạn nhập riêng ở menu Gia hạn.
+- Tổng Gia hạn thuộc Khu vực Quản lý, không thuộc nhân viên.
+- Gia Hạn có: Tổng Gia hạn, Đã Thu, Còn tồn, Tỉ lệ %.
+- Dữ liệu Gia hạn cũ trong daily_reports không được tự chuyển sang để tránh sai thực tế.

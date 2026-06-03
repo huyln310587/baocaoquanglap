@@ -1,0 +1,19 @@
+BẢN V22 - NỀN VNPT HEART
+
+Đã cập nhật background toàn hệ thống:
+- Bên trái: hình trái tim VNPT HEART
+- Bên phải: bảng chữ HEART
+- Nền xanh sáng, chữ và bảng vẫn dễ đọc
+
+Không cần chạy SQL Supabase.
+
+Cách dùng:
+1. Giải nén bản V22
+2. Copy file .env.local đang chạy tốt sang thư mục V22, đặt cùng cấp package.json
+3. Chạy:
+   npm.cmd install
+   npm.cmd run dev
+
+Nếu báo lỗi package.json, chạy:
+   dir /s /b package.json
+Sau đó cd vào đúng thư mục chứa package.json rồi chạy lại.
